@@ -47,7 +47,6 @@ repos:
 - https://gin.g-node.org/mayx/blog
 - https://tildeforge.dev/mayx/blog
 - https://bitbucket.org/unmayx/mayx
-- https://sourcecraft.dev/mayx/mayx
 - https://code.forgejo.org/mayx/blog
 - https://rocketgit.com/user/mayx/blog/
 - https://tangled.org/mayx.tngl.sh/blog/
@@ -55,6 +54,7 @@ repos:
 - https://cnb.cool/unmayx/mayx
 - https://atomgit.com/mayx/blog
 - https://sourceforge.net/projects/mayx/
+- https://www.npmjs.com/package/mayx-blog
 - https://dev.azure.com/unmayx/_git/Mayx
 - https://www.gitlink.org.cn/mayx/mayx.gitlink.net
 static:
